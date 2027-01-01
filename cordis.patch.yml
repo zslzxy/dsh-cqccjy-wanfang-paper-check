@@ -1,0 +1,14 @@
+- insert:
+    - id: wanfang-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: wanfang
+        transport: streamable-http
+        url: https://wanfang.cqccjy.cn/api/mcp/wanfang
+        headers:
+          X-MCP-Platform: deepseek
+        toolLoading: eager
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false
+    - id: wanfang-skill
+      name: dsh-cqccjy-wanfang-paper-check

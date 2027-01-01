@@ -1,0 +1,32 @@
+{
+  "name": "dsh-cqccjy-wanfang-paper-check",
+  "version": "1.0.0",
+  "description": "万方数据论文相似性查重（本科/硕博/高职高专/期刊/职称去除本人已发表/新文献/专著/课程作业版）与文本AIGC检测实时千字测算、自动解析建单直达微信扫码支付界面、商户单号免登录找回报告与万方四段编号官网验真（个人自查不收录入库）。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "assets"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "paper-check",
+    "wanfang",
+    "cqccjy"
+  ],
+  "homepage": "https://wanfang.cqccjy.cn",
+  "author": "两江新区查重教育咨询服务中心",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
