@@ -17,7 +17,7 @@ export function apply(ctx) {
       const content = await fs.readFile(SKILL_PATH, 'utf8')
       const body = content.replace(/^---[\s\S]*?---\s*/, '')
       return {
-        title: "重庆查重-万方",
+        title: "万方查重",
         instructions: [body],
       }
     },
